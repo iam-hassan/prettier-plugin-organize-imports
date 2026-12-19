@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@simonhaenisch](https://github.com/simonhaenisch) in [simonhaenisch/prettier-plugin-organize-imports](https://github.com/simonhaenisch/prettier-plugin-organize-imports).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 [![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/simonhaenisch/prettier-plugin-organize-imports/test.yml?label=CI)](https://github.com/simonhaenisch/prettier-plugin-organize-imports/actions?query=branch%3Amaster)
 
 # Prettier Plugin: Organize Imports
